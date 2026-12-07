@@ -1,0 +1,246 @@
+{
+  "selected_model": "logistic_regression_raw",
+  "validation_results": {
+    "logistic_regression_raw": {
+      "validation": {
+        "macro_f1": 0.8204561665999757,
+        "precision_macro": 0.8202169076751946,
+        "recall_macro": 0.8209532436763989,
+        "accuracy": 0.8208333333333333,
+        "confusion_matrix": [
+          [
+            104,
+            23
+          ],
+          [
+            20,
+            93
+          ]
+        ]
+      },
+      "parameters": {
+        "model": "LogisticRegression(class_weight='balanced', max_iter=2000)",
+        "model__C": "1.0",
+        "model__class_weight": "balanced",
+        "model__dual": "False",
+        "model__fit_intercept": "True",
+        "model__intercept_scaling": "1",
+        "model__l1_ratio": "None",
+        "model__max_iter": "2000",
+        "model__multi_class": "deprecated",
+        "model__n_jobs": "None",
+        "model__penalty": "l2",
+        "model__random_state": "None",
+        "model__solver": "lbfgs",
+        "model__tol": "0.0001",
+        "model__verbose": "0",
+        "model__warm_start": "False"
+      }
+    },
+    "logistic_regression_engineered": {
+      "validation": {
+        "macro_f1": 0.8164627363737487,
+        "precision_macro": 0.8164455864990624,
+        "recall_macro": 0.8175040066894292,
+        "accuracy": 0.8166666666666667,
+        "confusion_matrix": [
+          [
+            102,
+            25
+          ],
+          [
+            19,
+            94
+          ]
+        ]
+      },
+      "parameters": {
+        "model": "LogisticRegression(class_weight='balanced', max_iter=2000)",
+        "model__C": "1.0",
+        "model__class_weight": "balanced",
+        "model__dual": "False",
+        "model__fit_intercept": "True",
+        "model__intercept_scaling": "1",
+        "model__l1_ratio": "None",
+        "model__max_iter": "2000",
+        "model__multi_class": "deprecated",
+        "model__n_jobs": "None",
+        "model__penalty": "l2",
+        "model__random_state": "None",
+        "model__solver": "lbfgs",
+        "model__tol": "0.0001",
+        "model__verbose": "0",
+        "model__warm_start": "False"
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "macro_f1": 0.807678907393213,
+        "precision_macro": 0.807678907393213,
+        "recall_macro": 0.807678907393213,
+        "accuracy": 0.8083333333333333,
+        "confusion_matrix": [
+          [
+            104,
+            23
+          ],
+          [
+            23,
+            90
+          ]
+        ]
+      },
+      "parameters": {
+        "model__max_depth": "None",
+        "model__min_samples_leaf": "3",
+        "model__n_estimators": "300"
+      }
+    },
+    "hist_gradient_boosting": {
+      "validation": {
+        "macro_f1": 0.7955458196422052,
+        "precision_macro": 0.7954292859127536,
+        "recall_macro": 0.796355654658212,
+        "accuracy": 0.7958333333333333,
+        "confusion_matrix": [
+          [
+            100,
+            27
+          ],
+          [
+            22,
+            91
+          ]
+        ]
+      },
+      "parameters": {
+        "model": "HistGradientBoostingClassifier(random_state=21)",
+        "model__categorical_features": "from_dtype",
+        "model__class_weight": "None",
+        "model__early_stopping": "auto",
+        "model__interaction_cst": "None",
+        "model__l2_regularization": "0.0",
+        "model__learning_rate": "0.1",
+        "model__loss": "log_loss",
+        "model__max_bins": "255",
+        "model__max_depth": "None",
+        "model__max_features": "1.0",
+        "model__max_iter": "100",
+        "model__max_leaf_nodes": "31",
+        "model__min_samples_leaf": "20",
+        "model__monotonic_cst": "None",
+        "model__n_iter_no_change": "10",
+        "model__random_state": "21",
+        "model__scoring": "loss",
+        "model__tol": "1e-07",
+        "model__validation_fraction": "0.1",
+        "model__verbose": "0",
+        "model__warm_start": "False"
+      }
+    }
+  },
+  "locked_test": {
+    "V1": {
+      "selected": {
+        "macro_f1": 0.8216276477146043,
+        "precision_macro": 0.8199082133248932,
+        "recall_macro": 0.8244262558176858,
+        "accuracy": 0.825,
+        "confusion_matrix": [
+          [
+            77,
+            16
+          ],
+          [
+            12,
+            55
+          ]
+        ]
+      },
+      "logistic_regression_baseline": {
+        "macro_f1": 0.8276893622113198,
+        "precision_macro": 0.8261904761904761,
+        "recall_macro": 0.8298025999037073,
+        "accuracy": 0.83125,
+        "confusion_matrix": [
+          [
+            78,
+            15
+          ],
+          [
+            12,
+            55
+          ]
+        ]
+      }
+    },
+    "V2": {
+      "selected": {
+        "macro_f1": 0.7936814958091554,
+        "precision_macro": 0.796875,
+        "recall_macro": 0.7915601023017903,
+        "accuracy": 0.8,
+        "confusion_matrix": [
+          [
+            25,
+            9
+          ],
+          [
+            7,
+            39
+          ]
+        ]
+      },
+      "logistic_regression_baseline": {
+        "macro_f1": 0.7953964194373402,
+        "precision_macro": 0.7953964194373402,
+        "recall_macro": 0.7953964194373402,
+        "accuracy": 0.8,
+        "confusion_matrix": [
+          [
+            26,
+            8
+          ],
+          [
+            8,
+            38
+          ]
+        ]
+      }
+    },
+    "POOLED": {
+      "selected": {
+        "macro_f1": 0.8164627363737487,
+        "precision_macro": 0.8164455864990624,
+        "recall_macro": 0.8175040066894292,
+        "accuracy": 0.8166666666666667,
+        "confusion_matrix": [
+          [
+            102,
+            25
+          ],
+          [
+            19,
+            94
+          ]
+        ]
+      },
+      "logistic_regression_baseline": {
+        "macro_f1": 0.8204561665999757,
+        "precision_macro": 0.8202169076751946,
+        "recall_macro": 0.8209532436763989,
+        "accuracy": 0.8208333333333333,
+        "confusion_matrix": [
+          [
+            104,
+            23
+          ],
+          [
+            20,
+            93
+          ]
+        ]
+      }
+    }
+  }
+}
